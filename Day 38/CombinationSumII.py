@@ -1,34 +1,34 @@
-# Given a collection of candidate numbers (candidates) and a target number (target), find all unique combinations in candidates where the candidate numbers sum to target.
-
-# Each number in candidates may only be used once in the combination.
-
-# Note: The solution set must not contain duplicate combinations.
-
 class Solution:
     def combinationSum2(self, candidates: list[int], target: int) -> list[list[int]]:
-        output = []
+        path = []
+        result = []
         candidates.sort()
 
-        def dfs(ind, combination, total):
-            if total == target:
-                output.append(combination.copy())
-
+        def dfs(start, remainingTarget):
+            if remainingTarget == 0:
+                result.append(path.copy())
                 return
             
-            if total > target or ind == len(candidates):
+            if remainingTarget < 0 or start == len(candidates):
                 return
+
+            # choose
+            path.append(candidates[start])
+
+            # explore
+            dfs(start + 1, remainingTarget - candidates[start])
+
+            # unchoose
+            path.pop()
+
+            # skip
+            start += 1
+
+            while start < len(candidates) and candidates[start] == candidates[start - 1]:
+                start += 1
             
-            # include element branch
-            combination.append(candidates[ind])
-            dfs(ind + 1, combination, total + candidates[ind])
-            combination.pop()
+            dfs(start, remainingTarget)
+        
+        dfs(0, target)
 
-            # Skip element branch
-            while ind + 1 < len(candidates) and candidates[ind] == candidates[ind + 1]:
-                ind += 1
-            
-            dfs(ind + 1, combination, total)
-
-        dfs(0, [], 0)
-
-        return output
+        return result

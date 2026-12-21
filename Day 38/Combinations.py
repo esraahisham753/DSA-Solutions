@@ -1,29 +1,28 @@
-# Given two integers n and k, return all possible combinations of k numbers chosen from the range [1, n].
-
-# You may return the answer in any order.
-
 class Solution:
     def combine(self, n: int, k: int) -> list[list[int]]:
-        res = []
+        path = []
+        result = []
 
-        def dfs(i, combination):
-            if len(combination) == k:
-                res.append(combination.copy())
+        def dfs(start):
+            if len(path) == k:
+                result.append(path.copy())
+                return
 
+            if k - len(path) > n - start + 1:
                 return
             
-            # capacity check
-            if n - i + 1 < k - len(combination):
-                return
-            
-            combination.append(i)
+            # choose
+            path.append(start)
 
-            dfs(i + 1, combination)
+            # explore
+            dfs(start + 1)
 
-            combination.pop()
+            # unchoose
+            path.pop()
 
-            dfs(i + 1, combination)
+            # explore not adding this num
+            dfs(start + 1)
         
-        dfs(1, [])
+        dfs(1)
 
-        return res
+        return result
