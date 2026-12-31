@@ -1,222 +1,147 @@
-# 🚀 DSA Practice Solutions
+﻿# DSA Practice Journey
 
-> Daily problem-solving for data structures and algorithms, with a focus on consistency, pattern recognition, and interview readiness.
+> A day-by-day collection of solutions built while developing problem-solving habits and recognizing reusable data-structure and algorithm patterns.
 
-This repository contains a curated set of LeetCode-style and interview-focused solutions, organized by daily practice sessions. Each folder groups a small number of problems so the learning flow feels structured and progressive.
+This repository contains solutions from **Day 1 through Day 56**, written in **Python and Java**. The folders preserve the order of practice; this guide groups the work by the ideas and techniques used across those days.
 
-## ✨ What this repo includes
+## Repository structure
 
-- Daily DSA practice folders from Day 1 through Day 39
-- Solutions in both Python and Java
-- Problems covering arrays, strings, hashing, stacks, sliding windows, binary search, dynamic programming patterns, backtracking, and linked list operations
-- File names kept close to the original problem titles for easy lookup
-
-## 📁 Repository structure
-
-The project is organized by challenge day and currently spans Day 1 through Day 39:
-
-- Day 1
-- Day 2
-- Day 3
-- Day 4
-- Day 5
-- Day 6
-- Day 7
-- Day 8
-- Day 9
-- Day 10
-- Day 11
-- Day 12
-- Day 13
-- Day 14
-- Day 15
-- Day 16
-- Day 17
-- Day 18
-- Day 19
-- Day 20
-- Day 21
-- Day 22
-- Day 23
-- Day 24
-- Day 25
-- Day 26
-- Day 27
-- Day 28
-- Day 29
-- Day 30
-- Day 31
-- Day 32
-- Day 33
-- Day 34
-- Day 35
-- Day 36
-- Day 37
-- Day 38
-- Day 39
-
-Each folder contains one or more solution files with the relevant problem name and implementation.
-
-## 🧠 Languages used
-
-- Python
-- Java
-
-## 📊 Current progress
-
-This repository currently contains 96 solution files across 39 daily folders, covering core interview and algorithm topics such as:
-
-- Arrays and vectors
-- Strings and substring problems
-- Hashing and frequency maps
-- Two-pointer techniques
-- Sliding window patterns
-- Stack and queue problems
-- Monotonic stack patterns, including stock span
-- Parentheses processing and expression evaluation
-- Prefix sums and cumulative logic
-- Greedy strategies
-- Binary search
-- Search in sorted arrays, including finding element ranges and k closest elements
-- Binary search in rotated arrays and interval lookup
-- Dynamic programming fundamentals
-- Backtracking and permutation generation with duplicate handling
-- Subarray and matrix problems
-- Linked list manipulation and pointer-based problems
-
-## 🧩 Example layout
+Each `Day N` folder contains one or more problem solutions. Filenames follow the problem titles where practical, so you can browse chronologically or search for a problem directly.
 
 ```text
 Day 1/
   1-runningSum.py
   2-mostWordsFound.py
   3-containsDuplicate.py
-
-Day 9/
-  1-IntersectionofTwoArrays.py
-  2-FindAllDuplicatesinanArray.py
-  3-LongestConsecutiveSequence.py
-
-Day 10/
-  1-LeftandRightSumDifferences.java
-  2-FindPivotIndex.java
-  3-GridGame.java
-
-Day 18/
-  MinimumWindowSubstring.java
-  SubstringsofSizeThreewithDistinctCharacters.java
-
-Day 19/
-  DesignLinkedList.java
-  DeleteNodeinaLinkedList.java
-  RemoveLinkedListElements.java
-
-Day 20/
-  ReverseLinkedList.java
-  ReverseLinkedListII.java
-
-Day 21/
-  ReorderList.java
-  MiddleoftheLinkedList.java
-  LinkedListCycleII.java
-
-Day 22/
-  MergekSortedLists.java
-  MergeTwoSortedLists.java
-  SortList.java
-
-Day 23/
-  IntersectionofTwoLinkedLists.java
-  LinkedListCycle.java
-
-Day 24/
-  PalindromeLinkedList.java
-  RemoveNthNodeFromEndofList.java
-  Reverse Nodes in k-Group.java
-
-Day 25/
-  AsteroidCollision.java
-
-Day 26/
-  Basic Calculator.java
-  RemoveOutermostParentheses.java
-
-Day 27/
-  FinalPricesWithaSpecialDiscountinaShop.java
-  RemoveKDigits.java
-
-Day 28/
-  NextGreaterElementII.java
-  NumberofVisiblePeopleinaQueue.java
-
-Day 29/
-  LongestContinuousSubarrayWithAbsoluteDiffLessThanorEqualtoLimit.java
-  NumberofRecentCalls.java
-
-Day 30/
-  BaseballGame.java
-  OnlineStockSpan.java
-
-Day 31/
-  FindPeakElement.java
-  Searcha2DMatrix.java
-
-Day 32/
-  FindFirstandLastPositionofElementinSortedArray.java
-  FindKClosestElements.java
-  SearchInsertPosition.java
-
-Day 33/
-  KokoEatingBananas.java
-  Sqrt(x).java
-
-Day 34/
-  MergeIntervals.java
-  RelativeSortArray.java
-
-Day 35/
-  InsertInterval.java
-  MeetingRooms.java
-
-Day 36/
-  FindRightInterval.java
-  SearchinRotatedSortedArray.java
-
-Day 37/
-  CombinationSum.py
-
-Day 38/
-  CombinationSumII.py
-  Combinations.py
-
-Day 39/
-  PermutationDifferencebetweenTwoStrings.py
-  PermutationsII.py
+...
+Day 56/
+  MaxAreaofIsland.py
+  RottingOranges.py
 ```
 
-## ▶️ How to use
+## Patterns practiced
 
-Open any file to review the approach, logic, and implementation style.
+### Arrays, strings, and hash-based lookup
 
-For Python solutions:
+- **Counting and frequency maps:** count values or characters to validate anagrams, find duplicates, rank frequent items, and compare collections.
+- **Sets for membership and uniqueness:** detect duplicates, find intersections, and expand consecutive sequences from their starts.
+- **Index maps:** record positions for complement lookup, character windows, and permutation differences.
+- **In-place array updates:** overwrite a compacted prefix to remove or compress values while keeping constant extra space where possible.
+- **String construction and parsing:** reverse or compress strings, validate palindromes, and process nested or encoded expressions.
+- **Examples:** Two Sum, Group Anagrams, Longest Consecutive Sequence, String Compression, Top K Frequent Words.
+
+### Prefix sums and running totals
+
+- Build cumulative totals to answer range-sum and left/right contribution questions efficiently.
+- Count prior prefix sums to find subarrays with a target sum or a sum divisible by a value; this turns a subarray condition into a lookup over earlier cumulative states.
+- Apply row/column accumulation to matrix and grid problems.
+- **Examples:** Subarray Sum Equals K, Subarrays Divisible by K, Contiguous Array, Number of Submatrices That Sum to Target, Grid Game.
+
+### Two pointers
+
+- Move pointers inward for sorted-pair and container problems, choosing which side can still improve the answer.
+- Use read/write pointers to filter or compact arrays in place.
+- Compare values from both ends for palindrome and rain-water problems.
+- **Examples:** Two Sum II, 3Sum, Container With Most Water, Remove Element, Trapping Rain Water.
+
+### Sliding windows
+
+- Maintain a contiguous range with moving boundaries, updating counts or aggregates as elements enter and leave.
+- Use fixed-size windows for sums, averages, and distinct-element constraints; use variable-size windows when a condition becomes valid or invalid.
+- Track character frequencies for replacement, permutation, and minimum-cover windows.
+- Maintain monotonic deques when a window needs its maximum or minimum in constant amortized time.
+- **Examples:** Maximum Average Subarray I, Minimum Size Subarray Sum, Longest Repeating Character Replacement, Minimum Window Substring, Sliding Window Maximum, Sliding Window Median.
+
+### Stacks, queues, and monotonic structures
+
+- Use a stack for nested delimiters, expression evaluation, undo-like histories, and simulation.
+- Use a **monotonic stack** to find next greater elements, spans, discounts, visible people, or the smallest result after removals.
+- Use a queue or deque for order-preserving processing, recent-call windows, and breadth-first traversal.
+- Use two stacks to implement a queue; use a stack to implement a minimum-tracking stack.
+- **Examples:** Daily Temperatures, Basic Calculator, Online Stock Span, Remove K Digits, Asteroid Collision, Number of Recent Calls.
+
+### Linked lists and pointer manipulation
+
+- Traverse and update links for deletion, insertion, and reversal, with explicit handling of head changes.
+- Use slow/fast pointers to find a middle node or detect a cycle; align pointers or use a cycle-entry reset to find shared nodes and cycle starts.
+- Use a dummy node to simplify edge cases, and split/reconnect lists for reordering, palindrome checks, and k-group reversal.
+- Merge sorted lists pairwise or with a priority queue; use merge sort to sort a list without array indexing.
+- **Examples:** Reverse Linked List II, Linked List Cycle II, Reorder List, Remove Nth Node From End, Merge k Sorted Lists.
+
+### Binary search and ordered data
+
+- Search a sorted range by repeatedly discarding half the candidates; adapt boundary updates for insertion positions, first/last occurrences, peaks, and rotated arrays.
+- Search the **answer space** when feasibility is monotonic, such as minimum processing speed or integer square root.
+- Use sorted interval starts/ends and binary search to find matching or neighboring intervals.
+- **Examples:** Find First and Last Position, Search in Rotated Sorted Array, Koko Eating Bananas, Find Right Interval, Find K Closest Elements.
+
+### Intervals and greedy decisions
+
+- Sort intervals, then merge overlaps or insert a new interval while preserving order.
+- Use earliest-finish ordering to determine whether meetings can fit without overlap.
+- Make local choices when the problem's ordering or invariant proves they lead to a valid global result.
+- **Examples:** Merge Intervals, Insert Interval, Meeting Rooms, Relative Sort Array.
+
+### Recursion and backtracking
+
+- Build a partial choice, recurse, then undo the choice (choose, explore, unchoose).
+- Track a start index to avoid duplicate combinations, and sort or skip equal values to avoid repeated outputs.
+- Use constraint checks to prune invalid branches in arrangement and board-placement problems.
+- Model subsets, permutations, combinations, sum constraints, phone-digit choices, and word paths as search trees.
+- **Examples:** Subsets, Permutations II, Combination Sum II, N-Queens, Word Search.
+
+### Trees, graphs, and grid traversal
+
+- Use **DFS** for recursive tree traversals, path construction, subtree comparisons, and aggregate values such as depth, diameter, or maximum path sum.
+- Use **BFS** with a queue for level-order traversal and shortest-step spread across a grid.
+- Mark visited nodes or cells to prevent repeated work in connected components, path search, and island counting.
+- Represent graph connections with adjacency lists; use visited tracking when traversing or cloning a graph.
+- Apply tree-specific ordering and bounds for BST search, validation, deletion, and lowest common ancestor.
+- **Examples:** Number of Islands, Clone Graph, Rotting Oranges, Binary Tree Zigzag Level Order, Validate BST, Lowest Common Ancestor.
+
+### Heaps, priority queues, and top-k selection
+
+- Keep only the best `k` candidates with a bounded heap, or use a heap to repeatedly retrieve the next smallest/largest item.
+- Combine sorted inputs incrementally by placing each list's current head in a min-heap.
+- Use two heaps to maintain a running median; use indexed/lazy deletion when a sliding window needs removals from a heap.
+- Use a trie or custom ordering when the ranking rule includes lexicographic tie-breaking.
+- **Examples:** Kth Largest Element, Find Median from Data Stream, K Pairs with Smallest Sums, Smallest Range Covering Elements from K Lists, Top K Frequent Elements.
+
+### Trie and prefix search
+
+- Store characters along root-to-node paths for prefix lookup and dictionary membership.
+- Mark complete words at terminal nodes; use recursive search when a pattern includes wildcard characters.
+- **Examples:** Implement Trie, Design Add and Search Words, Longest Common Prefix with Trie, Word Search II.
+
+### Basic dynamic programming and state reuse
+
+- Express a problem as smaller overlapping states and reuse previously computed results instead of repeating work.
+- Practice a recurrence with iterative state updates for Fibonacci, and recognize where memoization or tabulation can apply.
+- **Example:** Fibonacci Number.
+
+## Practice progression
+
+The folder sequence reflects a broad progression: basic arrays and strings, lookup and prefix techniques, windows and stacks, linked lists, search and intervals, recursive combinations, then trees, heaps, tries, and graph/grid traversal. These patterns often combine: for example, a sliding window can use a frequency map, and graph traversal uses a queue or recursion plus a visited set.
+
+## Languages and running solutions
+
+Solutions are written in **Python** and **Java**. Many files are standalone LeetCode-style implementations, so class and method names follow the original problem format.
+
+For Python:
 
 ```bash
-python filename.py
+python "Day 1/1-runningSum.py"
 ```
 
-For Java solutions:
+For Java, compile and run from the relevant directory (the class name is in the source file):
 
 ```bash
 javac FileName.java
-java FileName
+java ClassName
 ```
 
-## 📝 Notes
+## Notes
 
-- The solutions are intended for learning, review, and interview preparation.
-- File names are kept close to the original problem titles to make navigation easier.
-- The repository continues to grow as more daily problems are solved.
-
-## 📜 License
-
-This repository is intended for personal learning and educational use.
+- This is a personal learning and interview-preparation repository.
+- The pattern guide summarizes techniques represented by the solutions; individual implementations may use different variants of a pattern.
+- New practice is added in day folders as the journey continues.
