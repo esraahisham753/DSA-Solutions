@@ -2,7 +2,7 @@
 
 > A day-by-day collection of solutions built while developing problem-solving habits and recognizing reusable data-structure and algorithm patterns.
 
-This repository contains solutions from **Day 1 through Day 56**, written in **Python and Java**. The folders preserve the order of practice; this guide groups the work by the ideas and techniques used across those days.
+This repository contains solutions from **Day 1 through Day 57**, written in **Python and Java**. The folders preserve the order of practice; this guide groups the work by the ideas and techniques used across those days.
 
 ## Repository structure
 
@@ -17,6 +17,9 @@ Day 1/
 Day 56/
   MaxAreaofIsland.py
   RottingOranges.py
+Day 57/
+  NumberofProvinces.py
+  NumberofOperationstoMakeNetworkConnected.py
 ```
 
 ## Patterns practiced
@@ -95,9 +98,12 @@ Day 56/
 - Use **DFS** for recursive tree traversals, path construction, subtree comparisons, and aggregate values such as depth, diameter, or maximum path sum.
 - Use **BFS** with a queue for level-order traversal and shortest-step spread across a grid.
 - Mark visited nodes or cells to prevent repeated work in connected components, path search, and island counting.
-- Represent graph connections with adjacency lists; use visited tracking when traversing or cloning a graph.
+- Represent graph connections with adjacency lists or an adjacency matrix; use visited tracking when traversing or cloning a graph.
+- Count connected components by starting a traversal from each unvisited node. For an undirected network, this identifies the separate groups that need to be connected.
+- Use **disjoint set union (Union-Find)** to maintain components as edges are processed. Find roots with path compression, and join smaller components under larger ones with union by size. A successful union reduces the component count by one.
+- Check feasibility before reconnecting a network: fewer than `n - 1` cables cannot connect `n` computers. When enough cables exist, connecting `c` components takes `c - 1` cable moves.
 - Apply tree-specific ordering and bounds for BST search, validation, deletion, and lowest common ancestor.
-- **Examples:** Number of Islands, Clone Graph, Rotting Oranges, Binary Tree Zigzag Level Order, Validate BST, Lowest Common Ancestor.
+- **Examples:** Number of Islands, Max Area of Island, Clone Graph, Rotting Oranges, Find if Path Exists in Graph, Number of Provinces, Number of Operations to Make Network Connected, Binary Tree Zigzag Level Order, Validate BST, Lowest Common Ancestor.
 
 ### Heaps, priority queues, and top-k selection
 
@@ -121,7 +127,7 @@ Day 56/
 
 ## Practice progression
 
-The folder sequence reflects a broad progression: basic arrays and strings, lookup and prefix techniques, windows and stacks, linked lists, search and intervals, recursive combinations, then trees, heaps, tries, and graph/grid traversal. These patterns often combine: for example, a sliding window can use a frequency map, and graph traversal uses a queue or recursion plus a visited set.
+The folder sequence reflects a broad progression: basic arrays and strings, lookup and prefix techniques, windows and stacks, linked lists, search and intervals, recursive combinations, then trees, heaps, tries, and graph/grid traversal. The latest graph practice extends traversal into connected-component counting and Union-Find for network connectivity. These patterns often combine: for example, a sliding window can use a frequency map, and graph traversal uses a queue or recursion plus a visited set.
 
 ## Languages and running solutions
 
@@ -144,4 +150,4 @@ java ClassName
 
 - This is a personal learning and interview-preparation repository.
 - The pattern guide summarizes techniques represented by the solutions; individual implementations may use different variants of a pattern.
-- New practice is added in day folders as the journey continues.
+- The pattern guide reflects the solutions currently present through Day 57; new practice can be added to the relevant sections as the journey continues.
